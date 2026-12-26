@@ -59,6 +59,10 @@ local KeySystem = {
             [372226183] = { --Flee the Facility
                 FFA = true,
             }, 
+            [10774764208] = { --ANIME PIXEL LEGENDS
+                FFA = false,
+            }, 
+            
         },
     },
     State = {
